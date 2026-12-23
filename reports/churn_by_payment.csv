@@ -1,0 +1,5 @@
+payment_method,customers,churn_6m,churn_obs,mrr_active
+Card,4918,21.9,36.93,1419426.0
+NetBanking,2612,26.42,41.58,718371.0
+UPI,8645,24.33,39.32,2408627.0
+Wallet,1825,32.33,48.0,446484.0

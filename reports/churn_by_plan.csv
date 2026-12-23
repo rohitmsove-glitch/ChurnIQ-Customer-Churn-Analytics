@@ -1,0 +1,4 @@
+plan_type,customers,churn_6m,churn_obs,mrr_active
+Basic,8030,27.93,44.56,1110739.0
+Premium,3580,21.79,36.06,1944239.0
+Standard,6390,22.49,36.12,1937930.0

@@ -1,0 +1,4 @@
+support_band,customers,churn_6m,churn_obs,mrr_active
+0 tickets,7863,23.21,37.98,2250034.0
+1-2 tickets,8191,24.61,39.93,2256035.0
+3+ tickets,1946,31.81,47.28,486839.0

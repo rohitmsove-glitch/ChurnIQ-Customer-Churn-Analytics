@@ -1,0 +1,5 @@
+risk_band,customers,churn_6m,churn_obs,mrr_active
+Low,5782,11.4,20.53,2360904.0
+Medium,6234,22.3,38.29,1728988.0
+High,4331,35.93,55.81,769112.0
+Very High,1653,51.72,71.75,133904.0

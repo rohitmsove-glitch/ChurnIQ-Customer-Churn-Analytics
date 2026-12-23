@@ -1,0 +1,5 @@
+usage_quartile,customers,churn_6m,churn_obs,mrr_active
+Q1 lowest,4502,34.45,53.27,589916.0
+Q2,4525,26.1,41.68,903000.0
+Q3,4475,21.72,34.97,1327751.0
+Q4 highest,4498,16.81,29.52,2172241.0
